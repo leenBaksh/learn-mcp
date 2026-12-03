@@ -86,3 +86,9 @@ Defaults to `Asia/Karachi` when no timezone is supplied.
 Step 01 requires no secrets.
 
 If secrets are introduced later, store local values in `.dev.vars`. Do not commit `.dev.vars` or other real environment files. The `.dev.vars.example` file is safe to commit.
+
+## Reflection
+
+- **What I learned:** I learned how to build a stateless remote MCP server using TypeScript, Cloudflare Workers, and MCP SDK v2. I also learned how to connect and test it with Claude and ChatGPT.
+- **What was hard and how I got past it:** Understanding MCP requests, fixing testing issues, and configuring the server connections was challenging. I worked through the errors step by step and verified the tools in both clients.
+- **What I will learn next on my own:** I will learn how to design better MCP tools with clear descriptions, typed input schemas, and proper error handling in Step 02.
