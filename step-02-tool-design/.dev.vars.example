@@ -1,0 +1,2 @@
+# Step 02 needs no secrets. If you add some later, copy this file to
+# .dev.vars (git-ignored) and put the real values there.
