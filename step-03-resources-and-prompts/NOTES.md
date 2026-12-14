@@ -83,8 +83,12 @@ The server does not need to move any of these features: tools handle note operat
 - ChatGPT custom MCP: successfully connected to the Step 03 server.
 - ChatGPT `list_notes` and `get_note`: successfully tested.
 - ChatGPT prompt interface: `summarize_notes` was not exposed as a selectable prompt; the summary was prepared manually.
-- Claude client verification: pending.
-- Remote resource-change notification: pending.
+- Claude custom MCP connector: successfully connected to the Step 03 server.
+- Claude `list_notes` and `get_note`: successfully tested; both returned the expected saved note data.
+- Claude Resources interface: `resources/list` and `resources/read` were not exposed in the connected chat interface; resources were independently verified using MCP Inspector.
+- Claude Prompts interface: `summarize_notes` was not exposed as a selectable prompt; the prompt was independently verified using MCP Inspector.
+- Claude evidence: saved `Claude list_notes.png` and `Claude get_note.png`.
+- Remote resource-change notification: pending; local SSE notification verified.
 
 ## Personal reflections
 
@@ -93,6 +97,7 @@ The server does not need to move any of these features: tools handle note operat
 2. One of the most challenging parts of Step 03 was implementing and testing resource-change notifications. I initially faced difficulties understanding the `subscriptions/listen` protocol, request headers, and the required modern protocol metadata. I overcame these challenges by inspecting the MCP SDK implementation, correcting the request format, and testing with multiple PowerShell windows. I successfully verified that creating a note triggers the `notifications/resources/list_changed` event on an active SSE subscription.
 
 3. In my next MCP project, I would like to implement stronger authentication and security, explore advanced resource capabilities, improve error handling, and integrate multiple data sources. I also want to build more advanced and reliable MCP applications that solve practical problems and provide better experiences for AI-powered systems.
+
 
 
 
